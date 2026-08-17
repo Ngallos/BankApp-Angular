@@ -247,10 +247,11 @@
 .page-loader {
     position: fixed;
     top: 0;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: min(100%, 560px);
+    left: 0;
+    right: 0;
+    bottom: 86px;
+    width: 100%;
+    height: auto;
     display: grid;
     place-items: center;
     background: rgba(255, 255, 255, 0.62);

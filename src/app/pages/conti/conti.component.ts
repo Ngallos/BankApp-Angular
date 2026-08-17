@@ -23,6 +23,8 @@ export class ContiComponent implements OnInit{
   users: any ;
   operation: any;
   operationRecords: any[] = [];
+  private loadingStartedAt = 0;
+  private readonly minLoadingMs = 800;
 
 
   ngOnInit(): void {
@@ -31,11 +33,17 @@ export class ContiComponent implements OnInit{
       return;
     }
 
+    this.loadingStartedAt = Date.now();
+
     forkJoin({
       conti: this.userService.getInfoConti().pipe(catchError(() => of(null))),
       operations: this.userService.getInfoOperations().pipe(catchError(() => of(null)))
     })
-      .pipe(finalize(() => (this.loading = false)))
+      .pipe(finalize(() => {
+        const elapsed = Date.now() - this.loadingStartedAt;
+        const remaining = Math.max(0, this.minLoadingMs - elapsed);
+        setTimeout(() => (this.loading = false), remaining);
+      }))
       .subscribe(({ conti, operations }) => {
         this.users = this.hasRecords(conti) ? conti : this.getFallbackConti();
         this.operation = this.hasRecords(operations) ? operations : this.getFallbackOperations();
