@@ -1,0 +1,37 @@
+<div id="containerAllOperation" *ngFor="let o of tuttiMovimenti">
+    <div id="contenitoreBackground" [style.background]="getInitialColor(o.fields?.description)">
+        <img id="svgIcons" [src]="getOperationIcon(o)" [alt]="o.fields?.description || 'Movimento'" />
+    </div>
+    <div id="containerOperation">
+        <div id="containerOperation1">
+            <div id="day">{{convertDate(o.fields.date)}}</div>
+            <div id="contabilizzato">NON CONTABILIZZATO</div>
+        </div>
+        <div id="pagamenti">
+            <div id="conto1">{{ o.fields.description | titlecase }}</div>
+            <div id="pagamento">
+                <span>{{ o.fields.operationValue | currency:'EUR' }}</span>
+                <svg id="chevron-action1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8.48 16.64">
+                    <defs>
+                        <style>
+                            .cls-2 {
+                                fill: none;
+                                stroke: black;
+                                stroke-linecap: round;
+                                stroke-linejoin: round;
+                                stroke-width: 2px;
+                            }
+                        </style>
+                    </defs>
+                    <g id="Livello_2" data-name="Livello 2">
+                        <g id="Livello_1-2" data-name="Livello 2">
+                            <polyline class="cls-2" points="1 1 7.48 8.44 1 15.64" />
+                        </g>
+                    </g>
+                </svg>
+            </div>
+        </div>
+        <div id="containerConto">{{o.fields.cardRef}}</div>
+    </div>
+</div>
+

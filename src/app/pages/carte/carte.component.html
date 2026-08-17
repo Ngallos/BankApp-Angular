@@ -1,0 +1,73 @@
+<div id="container">
+    <div id="containerShortCut">
+        <div id="containerGlass">
+            <div><img class="glass" src="../../assets/images/cerca.svg"></div>
+            <div class="text">
+                Cerca
+            </div>
+        </div>
+        <div id="containerHelp">
+            <div><img class="help" src="../../assets/images/aiuto.svg"></div>
+            <div class="text1">Aiuto</div>
+        </div>
+    </div>
+    <div class="carteText">Carte</div>
+    <div class="cardCont">
+        <div class="card">{{number}}
+        </div>
+    <div (click)="toggleSelected()">
+            <img class="star"
+                [src]="isSelected ? '../../assets/images/star_outline.svg' : '../../assets/images/star_filled.svg' ">
+        </div>
+    </div>
+    <div class="creditCards">
+        <img [src]="">
+    </div>
+    <div class="containerButtons" >
+    <div *ngFor="let m of multiplier; let i = index">
+        <button class="buttons">
+            {{m.circle}}
+            <img  class="imgSvg" [ngClass]="{
+                'imgSvg0' : i === 0,
+                'imgSvg2' : i ===2,
+                'imgSvg3' : i === 3}" [src]="m.img">
+        </button>
+        <div class="descriptionButtons">{{m.description}}</div>
+    </div>
+</div>
+</div>
+<div id="curva"></div>
+
+<div id="containerDisponibilità">
+    <div class="liquidity">Disponibilità</div>
+    <div class="monthYear">MeseDinamico</div>
+</div>
+<div id="containerProgress">
+    <div id="containerLiqutidity">
+        <div class="liquidatedRemaining">
+            Disponibilità residua
+        </div>
+        <div class="money">
+            {{randomDisponibilita | currency:'EUR':true}}
+        </div>
+    </div>
+    <div id="containerBar">
+        <progress style="color: rgb(228,85,0)" class="progress" [value]="randomDisponibilita" max="3000"></progress>
+    </div>
+    <div class="plafond">Plafond {{3000 | currency:'EUR':true}}</div>
+</div>
+<div class="addebiti">Addebiti</div>
+
+<div id="containerAddebiti" *ngFor="let ca of cards; let i = index">
+    {{ca.number}}
+    <img class="arrow" [ngClass]="{'arrow-reverse' : i === 1}" [src]="ca.arrow">
+    <div class="textAddebiti">{{ca.mese}}
+        <div class="nextAddebit">
+            {{ca.addebitare}}
+            {{ca.addebito}}
+        </div>
+    </div>
+    <div class="pays">{{randomDisponibilita | currency:'EUR':true}}
+    </div>
+</div>
+<app-tutti-imovimenti [tuttiMovimenti]="operation?.records" *ngIf="operation"></app-tutti-imovimenti>

@@ -1,0 +1,292 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    background-color: RGB(27, 104, 40);
+    width: auto;
+    height: 270px;
+    border-bottom: 1px solid RGB(27, 104, 40);
+    font-family: sans-serif;
+
+    #containerShortCut {
+        display: flex;
+        width: 100%;
+        height: 20px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    #containerGlass {
+        display: flex;
+        flex-direction: column;
+        margin: 10px 10px auto auto;
+
+        #glass {
+            width: 30px;
+            height: 16px;
+        }
+
+        #text {
+            color: white;
+            font-weight: bolder;
+        }
+    }
+
+    #conti {
+        color: white;
+        font-size: 30px;
+        font-weight: bolder;
+        height: 50px;
+        margin: 20px auto 15px 20px;
+    }
+
+    #containerHelp {
+        width: auto;
+        display: flex;
+        flex-direction: column;
+        margin: 10px 13px 0px 0px;
+
+        #help {
+            width: 18px;
+            height: 25px;
+        }
+
+        #help {
+            width: 30px;
+            height: 16px;
+        }
+
+        #text1 {
+            color: white;
+            margin-right: 5px;
+            font-weight: bolder;
+        }
+    }
+
+    #containerCard {
+        display: flex;
+        width: auto;
+        height: 85px;
+        justify-content: center;
+
+        #card {
+            display: flex;
+            width: 90%;
+            height: auto;
+            border-radius: 10px;
+            background-color: white;
+        }
+
+        .containerCC {
+            width: auto;
+            height: auto;
+            display: flex;
+            align-items: center;
+            .customerCare {
+                width: 80px;
+                height: 80px;
+                border-radius: 50%;
+                background-color: rgb(255, 225, 207)
+            }
+
+        }
+
+        .containerText {
+            width: auto;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin: 20px 15px;
+
+            .filiale {
+                font-size: 12px;
+                font-weight: bold;
+            }
+
+            .disponibile {
+                width: auto;
+                font-size: 11px;
+                margin: 3px 0px;
+            }
+        }
+
+        .containerIcon {
+            width: auto;
+            height: auto;
+            display: flex;
+            justify-content: center;
+            margin: 10px 0px 0px 8px;
+
+            .containerChat {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                margin-bottom: 10px;
+
+                .circleBackground {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 45px;
+                    height: 45px;
+                    background-color: rgb(231, 242, 229);
+                    border-radius: 50%;
+                    margin: 0px 10px 3px 10px;
+                }
+
+                .chat {
+                    display: flex;
+                    justify-content: center;
+                    width: 23px;
+                    height: 30px;
+                }
+
+                .chatText {
+                    font-weight: bold;
+                    color: rgb(27, 104, 40);
+                    margin-left: 19px;
+                }
+            }
+
+            .containerPhone {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                margin-bottom: 10px;
+
+                .circleBackground2 {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    width: 45px;
+                    height: 45px;
+                    background-color: rgb(231, 242, 229);
+                    border-radius: 50%;
+                    margin: 0px 10px 3px 10px;
+
+                    .phone {
+                        width: 23px;
+                        height: 35px;
+                        fill: rgb(63, 129, 38);
+                    }
+                }
+
+                .call {
+                    font-weight: bold;
+                    color: rgb(27, 104, 40);
+                    margin-left: 11px;
+                }
+            }
+        }
+    }
+
+    .containerChatPhone {
+        display: flex;
+        height: 50%;
+        align-items: center;
+    }
+}
+
+#containerCard2 {
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+
+    #card2 {
+        position: relative;
+        top: 17px;
+        display: flex;
+        width: 90%;
+        height: 85px;
+        border-radius: 10px;
+        background-color: white;
+        box-shadow: 1px 3px 2px 1px rgba(165, 163, 163, 0.169);
+
+        .containerBank {
+            width: auto;
+            height: auto;
+            display: flex;
+            align-items: center;
+
+            .backgroundC {
+                background-color: rgba(173, 216, 230, 0.461);
+                border-radius: 30%;
+
+                .bank {
+                    width: 70px;
+                    height: 70px;
+                }
+            }
+        }
+
+        .bankText {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin-left: 20px;
+            padding: 7px;
+
+            .textFiliale {
+                font-size: 13px;
+                font-weight: bold;
+            }
+
+            .description {
+                font-size: 12px;
+                margin-bottom: 8px;
+            }
+
+            .details {
+                font-weight: bolder;
+                font-size: 15px;
+                color: RGB(27, 104, 40);
+                ;
+            }
+        }
+    }
+
+}
+
+#curva {
+    width: 100%;
+    height: 40px;
+    margin-top: -10px;
+    background-color: RGB(27, 104, 40);
+    border-bottom-left-radius: 60%;
+    border-bottom-right-radius: 60%;
+}
+
+.containerMenu{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    .optionMenu{
+        display: flex;
+        align-items: center;
+        border-top: 1px solid rgba(211, 211, 211, 0.237);
+        width: 100%;
+        height: 50px;
+        border-bottom: 1px solid rgba(211, 211, 211, 0.237);
+        .textMenu{
+            margin-top: 2px;
+            font-size: 17px;
+            font-weight: bolder;
+        }
+        .svgIcons{
+            aspect-ratio: 1/1;
+            width: 30px;
+            margin: 0px 10px 0px 20px ;
+
+        }
+        #chevron-action1{
+            margin-left: auto;
+            margin-right: 20px;
+            width: 20px;
+            height: 20px;
+        }
+    }
+}

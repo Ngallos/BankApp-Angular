@@ -1,0 +1,260 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    background-color: RGB(27, 104, 40);
+    width: auto;
+    height: auto;
+    border-bottom: 1px solid RGB(27, 104, 40);
+    font-family: sans-serif;
+
+    #containerShortCut {
+        display: flex;
+        width: 100%;
+        height: 20px;
+        margin: 20px 10px 20px 0px;
+    }
+
+    #containerGlass {
+        display: flex;
+        flex-direction: column;
+        margin: 10px 10px auto auto;
+
+        .glass {
+            width: 30px;
+            height: 16px;
+        }
+
+        .text {
+            color: white;
+            font-weight: bolder;
+        }
+    }
+
+    #containerHelp {
+        width: auto;
+        display: flex;
+        flex-direction: column;
+        margin: 10px 13px 0px 0px;
+
+        .help {
+            width: 18px;
+            height: 25px;
+        }
+
+        .help {
+            width: 30px;
+            height: 16px;
+        }
+
+        .text1 {
+            color: white;
+            margin-right: 5px;
+            font-weight: bolder;
+        }
+    }
+
+    .carteText {
+        color: white;
+        font-size: 35px;
+        font-weight: bolder;
+        height: 50px;
+        margin: 10px auto -10px 20px;
+    }
+
+    .cardCont {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        width: auto;
+        height: auto;
+        margin-left: 23px;
+
+        .card {
+            font-weight: bold;
+            font-size: 14px;
+            color: white;
+        }
+
+        .star {
+            fill: white;
+            stroke: white;
+            width: 20px;
+            height: 15px;
+        }
+    }
+
+    .containerButtons {
+        display: flex;
+        justify-content: space-around;
+        width: auto;
+        height: auto;
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 4px;
+            width: 50px;
+            height: 50px;
+            border: none;
+            border-radius: 50%;
+            background-color: rgb(180, 212, 189);
+            .imgSvg{
+                width: 37px;
+                aspect-ratio: 1/1;
+            }
+            .imgSvg0{
+                margin-left: 5px;
+            }
+            .imgSvg2{
+                margin-left: 3px;
+            }
+            .imgSvg3{
+                transform: rotate(90deg);
+            }
+            
+        }
+
+        .descriptionButtons {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            width: 60px;
+            font-weight: bold;
+            margin-top: 5px;
+            color: white;
+        }
+    }
+
+}
+
+#curva {
+    width: 100%;
+    height: 40px;
+    margin-top: -10px;
+    background-color: RGB(27, 104, 40);
+    border-bottom-left-radius: 60%;
+    border-bottom-right-radius: 60%;
+}
+
+#containerDisponibilità {
+    display: flex;
+    justify-content: space-between;
+    width: auto;
+    height: auto;
+    margin: 25px 0px 0px 0px;
+    padding: 5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.148);
+
+    .liquidity {
+        font-size: 24px;
+        margin: 10px 0px 0px 20px;
+        font-weight: bold;
+    }
+
+    .monthYear {
+        align-self: center;
+        font-size: 12px;
+        margin-right: 20px;
+    }
+}
+
+#containerProgress {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: auto;
+    padding: 5px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.148);
+
+    #containerLiqutidity {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1px;
+        margin: 5px 30px;
+
+        .liquidatedRemaining {
+            font-size: 18px;
+        }
+
+        .money {
+            font-size: 23px;
+            font-weight: bold;
+            color: rgb(61, 61, 61);
+        }
+    }
+
+    #containerBar {
+        display: flex;
+        justify-content: center;
+
+        .progress {
+            width: 90%;
+            height: 27px;
+        }
+    }
+
+    .plafond {
+        font-size: 12px;
+        margin: 0px 20px 10px auto;
+        color: rgb(61, 61, 61);
+    }
+
+}
+
+.addebiti {
+    font-weight: bold;
+    font-size: 24px;
+    padding: 10px;
+    margin-left: 19px;
+}
+
+#containerAddebiti {
+    width: auto;
+    height: auto;
+    display: flex;
+    background-color: white;
+    margin: 15px 30px 15px 30px;
+    border: 1px solid rgb(240, 240, 240);
+    box-shadow: 1px 3px 6px 1px rgb(165, 163, 163);
+    border-radius: 5px;
+
+    .arrow {
+        margin: 10px 0px 0px 10px;
+        width: 40px;
+        height: 40px;
+        transform: rotate(90deg);
+        border-radius: 100%;
+        border: rgb(32, 125, 11);
+        box-shadow: -5px 10px 5px -4px rgb(80, 183, 72);
+    }
+
+    .arrow-reverse {
+        margin: 10px 0px 0px 10px;
+        width: 40px;
+        height: 40px;
+        transform: rotate(270deg);
+        border-radius: 100%;
+        border: rgb(32, 125, 11);
+        box-shadow: 5px -10px 5px -4px rgb(80, 183, 72);
+    }
+
+    .textAddebiti {
+        font-size: 18px;
+        font-weight: bold;
+        margin: 10px 5px;
+    }
+
+    .nextAddebit {
+        font-weight: normal;
+        margin-top: 5px;
+        font-size: 12px;
+    }
+
+    .pays {
+        margin: 20px 20px 20px auto;
+        font-size: 20px;
+        font-weight: bold;
+    }
+}

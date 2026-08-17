@@ -1,0 +1,4 @@
+<component-carte [datiDiCarte]="users" *ngIf="users && !loading">
+</component-carte>
+<app-spinner *ngIf="loading">caricamento</app-spinner>
+<app-movimenti [datiMovimenti]="operation?.records" *ngIf="operation?.records.length>0  && !loading"></app-movimenti>

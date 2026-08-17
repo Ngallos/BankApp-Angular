@@ -1,0 +1,99 @@
+#containerAllOperation {
+    width: 100%;
+    height: auto;
+    display: flex;
+    margin: 10px 15px 0px 0px;
+    border-top: 1px solid rgba(128, 128, 128, 0.148);
+    padding-bottom: 6px;
+    box-sizing: border-box;
+
+    #image {
+        width: 60px;
+        height: 60px;
+        margin: 0px 0px 10px 15px;
+    }
+
+    #contenitoreBackground {
+        display: flex;
+        width: 50px;
+        border-radius: 60%;
+        height: 50px;
+        flex-basis: 50px;
+        margin: auto;
+        flex-direction: column;
+        position: relative;
+        background: rgba(165, 46, 46, 0.131);
+    }
+
+    #svgIcons {
+        width: 30px;
+        aspect-ratio: 1 / 1;
+        margin: auto;
+    }
+
+    #containerOperation {
+        width: 80%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        margin: 10px 4px 0px 0px;
+
+        #containerOperation1 {
+            width: auto;
+            margin: 0px 0px 6px 0px;
+            height: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        #day {
+            font-weight: bold;
+            font-size: 13.6px;
+        }
+
+        #contabilizzato {
+            color: #365eb0;
+            font-size: 13.6px;
+            font-weight: bold;
+            margin-right: 11px;
+
+        }
+
+        #pagamenti {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: auto;
+            min-height: 40px;
+            gap: 12px;
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        #conto1 {
+            width: auto;
+            height: auto;
+            font-size: 13px;
+            font-weight: bolder;
+            text-transform: capitalize;
+        }
+
+        #pagamento {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: bold;
+            font-size: 12px;
+            margin-right: 10px;
+            white-space: nowrap;
+        }
+        #chevron-action1 {
+            width: 10px;
+            height: 12px;
+        }
+        #containerConto {
+            display: flex;
+            margin-top: 16px;
+        }
+    }
+}

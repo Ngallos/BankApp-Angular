@@ -1,0 +1,31 @@
+<div class="login-page">
+    <div class="brand-block">
+        <div class="brand-mark">BankApp</div>
+        <p class="brand-subtitle">Progetto didattico per esercitazione front-end</p>
+        <p class="brand-note">Apri la preview mobile o la console del browser per vedere la demo correttamente.</p>
+    </div>
+
+    <div id="container">
+        <form id="containerLogin" [formGroup]="form" (ngSubmit)="onSubmit()">
+            <div class="demo-note">Demo accesso bancario</div>
+
+            <label class="description" for="login-email">E-mail</label>
+            <input id="login-email" formControlName="email" class="input" type="email" placeholder="nome@esempio.it">
+            <div *ngIf="email && email.invalid && email.touched">
+                <div class="alert" *ngIf="email.errors && email.errors['required']">
+                    Il campo è obbligatorio
+                </div>
+            </div>
+
+            <label class="description" for="login-password">Password</label>
+            <input id="login-password" formControlName="password" class="input" type="password" placeholder="••••••••">
+            <div *ngIf="password && password.invalid && password.touched">
+                <div class="alert" *ngIf="password.errors && password.errors['required']">
+                    Inserisci la password
+                </div>
+            </div>
+
+            <button type="submit" class="button">Accedi alla demo</button>
+        </form>
+    </div>
+</div>

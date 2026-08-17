@@ -1,0 +1,278 @@
+#containerOperazioni {
+    width: auto;
+    max-height: calc(100vh - 180px);
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    padding-bottom: 110px;
+    box-sizing: border-box;
+
+    #operation {
+        width: auto;
+        height: auto;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        margin: 25px 13px auto 13px;
+        font-size: 22px;
+        position: sticky;
+        top: 0;
+        background: white;
+        z-index: 1;
+    }
+
+    #operazioni {
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .chevron-down {
+        height: 12px;
+        min-height: 6px;
+        margin: 6px 5px 0px 5px;
+    }
+
+    .chevron-down-rotate {
+        height: 12px;
+        min-height: 6px;
+        margin: 6px 5px 0px 5px;
+        transform: rotate(3.142rad);
+    }
+
+    #viewAll {
+        color: RGB(27, 104, 40);
+        font-size: 18px;
+    }
+
+    #chevron-action {
+        margin-bottom: -1px;
+        width: 10px;
+        height: 14px;
+    }
+
+    #chevron-action1 {
+        width: 10px;
+        height: 12px;
+    }
+    #containerRotated.show{
+        height: 100px;
+        margin: 13px 15px 8px 0px;
+        padding: 6px 0px;
+        transition: all 0.5peròs linear ;
+        border-top: 1px solid rgba(128, 128, 128, 0.148);
+
+    }
+    #containerRotated {
+        width: 100%;
+        height: 0px;
+        overflow: hidden;
+        transition: all 0.3s ease-in-out ;
+        display: flex;
+        margin: 0px;
+        border-top: 0px solid rgba(128, 128, 128, 0.148);
+        padding: 0px;
+        box-sizing: border-box;
+        #containerSlider {
+            display: flex;
+            flex-direction: row;
+            width: auto;
+            height: auto;
+            margin: 15px 12px;
+
+            .switch {
+                position: relative;
+                display: inline-block;
+                width: 60px;
+                height: 34px;
+            }
+
+            /* Hide default HTML checkbox */
+            .switch input {
+                opacity: 0;
+                width: 0;
+                height: 0;
+            }
+
+            /* The slider */
+            .slider {
+                position: absolute;
+                cursor: pointer;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-color: #ccc;
+                -webkit-transition: .4s;
+                transition: .4s;
+            }
+
+            .slider:before {
+                position: absolute;
+                content: "";
+                height: 26px;
+                width: 26px;
+                left: 4px;
+                bottom: 4px;
+                background-color: #258800;
+                -webkit-transition: .4s;
+                transition: .4s;
+            }
+
+            input:checked+.slider {
+                background-color: #5ca740;
+            }
+
+            input:focus+.slider {
+                box-shadow: 0 0 0px  #5ca740;
+            }
+
+            input:checked+.slider:before {
+                -webkit-transform: translateX(26px);
+                -ms-transform: translateX(26px);
+                transform: translateX(26px);
+            }
+
+            /* Rounded sliders */
+            .slider.round {
+                border-radius: 34px;
+            }
+
+            .slider.round:before {
+                border-radius: 50%;
+            }
+        }
+        #containerSliderText {
+            display: flex;
+            flex-direction: column;
+            width: auto;
+            height: auto;
+            margin: 16px 0px 4px -5px;
+            padding-right: 10px;
+
+            #notOperation {
+                font-weight: bold;
+                font-size: 16px;
+                margin: 0px 0px 5px 0px;
+            }
+
+            #creditCard {
+                font-size: 15px;
+                color: #808080cc;
+            }
+
+        }
+    }
+
+
+    #containerAllOperation {
+        width: 100%;
+        height: auto;
+        display: flex;
+        margin: 10px 15px 0px 0px;
+        border-top: 1px solid rgba(128, 128, 128, 0.148);
+        padding-bottom: 6px;
+        box-sizing: border-box;
+
+        #image {
+            width: 60px;
+            height: 60px;
+            margin: 0px 0px 10px 15px;
+        }
+
+        #contenitoreBackground {
+            display: flex;
+            width: 50px;
+            border-radius: 60%;
+            height: 50px;
+            flex-basis: 50px;
+            margin: auto;
+            flex-direction: column;
+            position: relative;
+            background: rgba(165, 46, 46, 0.131);
+            overflow: hidden;
+        }
+
+        #svgIcons {
+            width: 30px;
+            aspect-ratio: 1 / 1;
+            margin: auto;
+        }
+
+        .initialsBadge {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.7rem;
+            font-weight: 700;
+            color: rgb(27, 104, 40);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        #containerOperation {
+            width: 80%;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            margin: 10px 4px 0px 0px;
+
+            #containerOperation1 {
+                width: auto;
+                margin: 0px 0px 6px 0px;
+                height: 20px;
+                display: flex;
+                justify-content: space-between;
+            }
+
+            #day {
+                font-weight: bold;
+                font-size: 13.6px;
+            }
+
+            #contabilizzato {
+                color: #365eb0;
+                font-size: 13.6px;
+                font-weight: bold;
+                margin-right: 11px;
+
+            }
+
+            #pagamenti {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: auto;
+                min-height: 40px;
+                gap: 12px;
+                font-size: 15px;
+                margin-bottom: 5px;
+            }
+
+            #conto1 {
+                width: auto;
+                height: auto;
+                font-size: 13px;
+                font-weight: bolder;
+                text-transform: capitalize;
+            }
+
+            #pagamento {
+                display: flex;
+                align-items: center;
+                gap: 6px;
+                font-weight: bold;
+                font-size: 12px;
+                margin-right: 10px;
+                white-space: nowrap;
+            }
+
+            #containerConto {
+                display: flex;
+                margin-top: 16px;
+            }
+        }
+    }
+}

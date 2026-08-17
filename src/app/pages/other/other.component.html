@@ -1,0 +1,34 @@
+<div id="globalContainer">
+    <div class="containerOption">
+        <div class="containerSvg">
+            <div class="flexContainer" *ngFor="let menu of topBarMenu; let i = index">
+                <div class="divIcons"><img class="icons" [src]="menu.url"></div>
+                <div class="textMenu">{{menu.section}}</div>
+                <div class="line" [ngClass]="{'line4': i===3}"></div>
+            </div>
+        </div>
+    </div>
+    <div class="personContainer">
+        <div class="circleName">FR</div> <!--Applicare metodo per visualizzare solo le iniziali -->
+        <div class="containerProfile">
+            <div class="myProfile">Il Mio Profilo</div>
+            <div class="name">{{name}}</div>
+        </div>
+        <div class="details">Dettagli</div>
+    </div>
+    <div class="menu">
+        <div class="firstMenu" *ngFor="let firstM of firstMenu">
+            <div class="divIcons1"><img class="iconsMenu" [src]="firstM.url"></div>
+            <div class="textFirstMenu">{{firstM.section}}</div>
+        </div>
+        <div class="line2"></div>
+        <div class="secondMenu" *ngFor="let secondM of secondMenu">
+            <div class="divIcons2">
+                <img class="iconsMenu2" [src]="secondM.url">
+            </div>
+            <div class="textSecondMenu">{{secondM.section}}</div>
+        </div>
+        <div class="line2">
+    </div>
+    </div>
+    <button class="button" (click)="logout()">Logout</button>

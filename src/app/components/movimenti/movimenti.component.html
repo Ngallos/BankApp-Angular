@@ -1,0 +1,95 @@
+<div id="containerOperazioni">
+    <div id="operation">
+        <div id="operazioni"> Operazioni </div>
+        <div><span (click)="rotateToggle()"><svg [class.chevron-down-rotate]="rotate" class="chevron-down"
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.4 14.48">
+                    <defs>
+                        <style>
+                            .cls-3 {
+                                fill: none;
+                                stroke: black;
+                                stroke-linecap: round;
+                                stroke-linejoin: round;
+                                stroke-width: 2px;
+                            }
+                        </style>
+                    </defs>
+                    <g id="Livello_2" data-name="Livello 2">
+                        <g id="Livello_1-2" data-name="Livello 1">
+                            <polyline class="cls-3" points="1 1 14.68 13.48 27.4 1" />
+                        </g>
+                    </g>
+                </svg></span></div>
+        <div id="viewAll" routerLink="/visualizza">Visualizza tutte <span> <svg id="chevron-action"
+                    style="fill:none; color: RGB(27, 104, 40);" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 8.48 16.64">
+                    <defs>
+                        <style>
+                            .cls-1 {
+                                fill: none;
+                                stroke: #3b8c25;
+                                stroke-linecap: round;
+                                stroke-linejoin: round;
+                                stroke-width: 2px;
+                            }
+                        </style>
+                    </defs>
+                    <g id="Livello_2" data-name="Livello 2">
+                        <g id="Livello_1-2" data-name="Livello 1">
+                            <polyline class="cls-1" points="1 1 7.48 8.44 1 15.64" />
+                        </g>
+                    </g>
+                </svg></span></div>
+    </div>
+    <div [class.show]="rotate" id="containerRotated">
+        <div id="containerSlider">
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider round"></span>
+            </label>
+        </div>
+        <div id="containerSliderText">
+            <div id="notOperation">Mostra operazioni non addebitate</div>
+            <div id="creditCard">Es. Carte di credito, addebito mensile, proposte commerciali relative alle carte di
+                credito ecc.</div>
+        </div>
+    </div>
+    <div *ngIf="datiMovimenti && datiMovimenti.length">
+        <div id="containerAllOperation" *ngFor="let o of datiMovimenti">
+            <div id="contenitoreBackground" [style.background]="getInitialColor(o.fields?.description)">
+                <img id="svgIcons" [src]="getOperationIcon(o)" [alt]="o.fields?.description || 'Movimento'" />
+            </div>
+            <div id="containerOperation">
+                <div id="containerOperation1">
+                    <div id="day">{{ convertDate(o.fields.date) }}</div>
+                    <div id="contabilizzato">NON CONTABILIZZATO</div>
+                </div>
+                <div id="pagamenti">
+                    <div id="conto1">{{ o.fields.description | titlecase }}</div>
+                    <div id="pagamento">
+                        <span>{{ o.fields.operationValue | currency:'EUR' }}</span>
+                        <svg id="chevron-action1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8.48 16.64">
+                            <defs>
+                                <style>
+                                    .cls-2 {
+                                        fill: none;
+                                        stroke: black;
+                                        stroke-linecap: round;
+                                        stroke-linejoin: round;
+                                        stroke-width: 2px;
+                                    }
+                                </style>
+                            </defs>
+                            <g id="Livello_2" data-name="Livello 2">
+                                <g id="Livello_1-2" data-name="Livello 2">
+                                    <polyline class="cls-2" points="1 1 7.48 8.44 1 15.64" />
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+                <div id="containerConto">{{ o.fields.cardRef }}</div>
+            </div>
+        </div>
+    </div>
+</div>

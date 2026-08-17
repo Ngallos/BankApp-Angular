@@ -1,0 +1,100 @@
+#containerShortCut {
+    display: flex;
+    width: 100%;
+    height: 20px;
+    margin-bottom: 20px;
+}
+
+#containerGlass {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 10px auto auto;
+
+    #glass {
+        width: 30px;
+        height: 16px;
+    }
+
+    #text {
+        color: rgb(27, 104, 40);
+        font-weight: bolder;
+    }
+}
+
+#containerHelp {
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    margin: 10px 13px 0px 0px;
+
+    #help {
+        width: 18px;
+        height: 25px;
+    }
+
+    #help {
+        width: 30px;
+        height: 16px;
+    }
+
+    #text1 {
+        color: RGB(27, 104, 40);
+        margin-right: 5px;
+        font-weight: bolder;
+    }
+}
+
+#operationContainer {
+    display: flex;
+    flex-direction: column;
+
+    .operation {
+        font-weight: bold;
+        font-size: 30px;
+        margin: 20px 0px 0px 20px;
+    }
+
+    .frequentOperations {
+        font-weight: bold;
+        font-size: 22px;
+        margin: 17px 0px 0px 35px;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 90%;
+        background-color: rgb(248, 248, 248);
+        margin: 20px 20px;
+        border-radius: 10px;
+        .text {
+            display: flex;
+            justify-content: space-between;
+            font-size: 18px;
+            margin: 10px 20px;
+        }
+
+        .chevron-action1 {
+            width: 9px;
+            height: 9px;
+        }
+    }
+
+    .allOperation {
+        font-weight: bold;
+        font-size: 23px;
+        margin: 5px 0px 0px 25px;
+    }
+    .wire{
+        font-weight: bold;
+        font-size: 19px;
+        margin: 27px 0px 0px 25px;
+    }
+
+    .bancomat{
+        font-weight: bold;
+        font-size: 19px;
+        margin: 10px 0px 0px 25px;
+    }
+}

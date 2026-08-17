@@ -1,0 +1,178 @@
+#globalContainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+
+    .containerOption {
+        margin: 20px auto 15px auto;
+        width: 90%;
+        height: 50px;
+        padding: 10px;
+        background-color: rgb(248, 248, 248);
+        border-radius: 20px;
+
+        .containerSvg {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            width: auto;
+            height: auto;
+
+            .flexContainer {
+                display: flex;
+                flex-direction: column;
+                .divIcons {
+                    display: flex;
+                    justify-content: center;
+                    padding: 1px;
+                    margin-bottom: 5px;
+
+                    .icons {
+                        display: flex;
+                        justify-content: center;
+                        aspect-ratio: 1/1;
+                        width: 30px;
+                        height: 30px;
+                    }
+                }
+                .textMenu {
+                    display: flex;
+                    font-size: 9px;
+                    font-weight: bolder;
+                    color: green;
+                }
+                .line{
+                    position: relative;
+                    border-right: 1px solid rgba(128, 128, 128, 0.237);
+                    height: 20px;
+                    left: 18px;
+                    bottom: 30px;
+                    }
+                .line4{
+                    height: 0px;
+                    left: 0px;
+                    bottom: 0px;
+                }   
+            }
+        }
+    }
+
+    .personContainer {
+        display: flex;
+        margin: 10px auto 20px auto;
+        width: 90%;
+        height: 50px;
+        padding: 10px;
+        background-color: rgb(248, 248, 248);
+        border-radius: 20px;
+
+        .circleName {
+            display: flex;
+            margin-right: 5px;
+            margin-top: 3px;
+            padding: 2px;
+            background-color: rgb(193, 220, 187);
+            width: 40px;
+            height: 40px;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            font-size: 17px;
+            color: rgb(89, 145, 74);
+        }
+
+        .containerProfile {
+            display: flex;
+            flex-direction: column;
+            padding: 7px;
+
+            .myProfile {
+                font-size: 15px;
+                font-weight: bold;
+            }
+
+            .name {
+                font-size: 12px;
+                font-weight: bold;
+            }
+        }
+    }
+    .details {
+        font-size: 15px;
+        margin-left: auto;
+        margin-top: 4px;
+        color: rgb(95, 153, 57);
+    }
+    .menu{
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        height: auto;
+        .firstMenu{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            width: 100%;
+            margin: 10px 5% 0px 5%;
+            .divIcons1{
+                display: flex;
+                justify-content: center;
+                padding: 1px;
+                margin-bottom: 5px;
+                .iconsMenu{
+                    display: flex;
+                    width: 30px;
+                    height: 30px;
+                    aspect-ratio: 1/1;
+                    margin-right: 20px ;
+                }
+            }
+            .textFirstMenu{
+                font-size: 16px;
+                font-weight: bold;
+            }
+        }
+        .secondMenu{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            width: 100%;
+            margin: 10px 5% 0px 5%;
+            .divIcons2{
+                display: flex;
+                justify-content: center;
+                padding: 1px;
+                margin-bottom: 5px;
+                .iconsMenu2{
+                    display: flex;
+                    width: 30px;
+                    height: 30px;
+                    aspect-ratio: 1/1;
+                    margin-right: 20px ;
+                }
+            }
+            .textSecondMenu{
+                font-size: 16px;
+                font-weight: bold;
+            }
+        }
+    }
+    .line2{
+        width: 100%;
+        border-top: 1px solid rgba(128, 128, 128, 0.365);
+        margin: 15px 5% 2px 5%;
+    }
+}
+.button{
+    width: 90%;
+    height: 50px;
+    background-color: rgb(248, 248, 248);
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    justify-content: center;
+    margin-left: 20px;
+    margin-top: 20px;
+}

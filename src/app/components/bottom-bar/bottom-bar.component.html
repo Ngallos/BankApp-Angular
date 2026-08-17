@@ -1,0 +1,14 @@
+<footer id="header">
+    <div id="containerMenu">
+        <nav class="navBar">
+            <div class="iconSvg">
+                <div class="svg" routerLinkActive="active" *ngFor="let i of menuItems">
+                    <div routerLink="{{i.name.replaceAll(' ','')}}" routerLinkActive="active" #rla="routerLinkActive">
+                        <img src="{{rla.isActive ? i.url1 : i.url}}" />
+                    </div>
+                    <div  class="menu">{{i.name}}</div>
+                </div>
+            </div>
+        </nav>
+    </div>
+</footer>
