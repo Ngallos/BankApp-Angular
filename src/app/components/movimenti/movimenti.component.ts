@@ -16,9 +16,75 @@ export class MovimentiComponent implements OnInit {
 
   dati: any;
   rotate = false;
+  showContabilizzate = false;
 
   rotateToggle(): void {
     this.rotate = !this.rotate;
+  }
+
+  onToggleContabilizzate(event: Event): void {
+    const input = event.target as HTMLInputElement | null;
+    this.showContabilizzate = !!input?.checked;
+  }
+
+  get movimentiList(): any[] {
+    return Array.isArray(this.datiMovimenti) ? this.datiMovimenti : [];
+  }
+
+  get contabilizzateMovimenti(): any[] {
+    return this.movimentiList.filter((m) => this.isContabilizzata(m));
+  }
+
+  get nonContabilizzateMovimenti(): any[] {
+    return this.movimentiList.filter((m) => !this.isContabilizzata(m));
+  }
+
+  get isContabilizzateFallbackActive(): boolean {
+    return this.showContabilizzate && this.contabilizzateMovimenti.length === 0 && this.movimentiList.length > 0;
+  }
+
+  get filteredMovimenti(): any[] {
+    if (this.showContabilizzate) {
+      return this.contabilizzateMovimenti.length > 0 ? this.contabilizzateMovimenti : this.movimentiList;
+    }
+
+    return this.nonContabilizzateMovimenti.length > 0 ? this.nonContabilizzateMovimenti : this.movimentiList;
+  }
+
+  isContabilizzata(operation: any): boolean {
+    const raw =
+      operation?.fields?.contabilizzata ??
+      operation?.fields?.contabilizzato ??
+      operation?.fields?.statoContabilizzazione ??
+      operation?.fields?.status ??
+      operation?.fields?.settled ??
+      operation?.fields?.booked;
+
+    if (typeof raw === 'boolean') {
+      return raw;
+    }
+
+    if (typeof raw === 'string') {
+      const value = raw.trim().toLowerCase();
+      if (['true', '1', 'yes', 'si', 'sì', 'contabilizzato'].includes(value)) {
+        return true;
+      }
+      if (['false', '0', 'no', 'non contabilizzato'].includes(value)) {
+        return false;
+      }
+    }
+
+    if (typeof raw === 'number') {
+      return raw === 1;
+    }
+
+    const timestamp = Number(operation?.fields?.date || 0);
+    const nowInSeconds = Math.floor(Date.now() / 1000);
+    return timestamp > 0 && (nowInSeconds - timestamp) > (2 * 24 * 60 * 60);
+  }
+
+  getStatoOperazioneLabel(operation: any): string {
+    return this.isContabilizzata(operation) ? 'CONTABILIZZATO' : 'NON CONTABILIZZATO';
   }
 
   convertDate(date?: number): string {

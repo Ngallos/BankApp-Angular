@@ -1,10 +1,23 @@
+:host {
+    display: block;
+    width: 100%;
+}
+
+#movimentiPage {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 86px);
+    padding: 6px 0 110px;
+    box-sizing: border-box;
+}
+
 #containerAllOperation {
     width: 100%;
     height: auto;
     display: flex;
-    margin: 10px 15px 0px 0px;
+    margin: 12px 0 0;
     border-top: 1px solid rgba(128, 128, 128, 0.148);
-    padding-bottom: 6px;
+    padding: 8px 0 10px;
     box-sizing: border-box;
 
     #image {
@@ -15,10 +28,10 @@
 
     #contenitoreBackground {
         display: flex;
-        width: 50px;
+        width: 52px;
         border-radius: 60%;
-        height: 50px;
-        flex-basis: 50px;
+        height: 52px;
+        flex-basis: 52px;
         margin: auto;
         flex-direction: column;
         position: relative;
@@ -26,7 +39,7 @@
     }
 
     #svgIcons {
-        width: 30px;
+        width: 32px;
         aspect-ratio: 1 / 1;
         margin: auto;
     }
@@ -48,12 +61,12 @@
 
         #day {
             font-weight: bold;
-            font-size: 13.6px;
+            font-size: 14.5px;
         }
 
         #contabilizzato {
             color: #365eb0;
-            font-size: 13.6px;
+            font-size: 13px;
             font-weight: bold;
             margin-right: 11px;
 
@@ -73,7 +86,7 @@
         #conto1 {
             width: auto;
             height: auto;
-            font-size: 13px;
+            font-size: 15px;
             font-weight: bolder;
             text-transform: capitalize;
         }
@@ -83,7 +96,7 @@
             align-items: center;
             gap: 6px;
             font-weight: bold;
-            font-size: 12px;
+            font-size: 14px;
             margin-right: 10px;
             white-space: nowrap;
         }
@@ -94,6 +107,8 @@
         #containerConto {
             display: flex;
             margin-top: 16px;
+            font-size: 13px;
+            color: #333;
         }
     }
 }

@@ -4,6 +4,7 @@
     display: flex;
     flex-direction: column;
     overflow-y: auto;
+    overflow-x: hidden;
     padding-bottom: 110px;
     box-sizing: border-box;
 
@@ -55,23 +56,13 @@
         width: 10px;
         height: 12px;
     }
-    #containerRotated.show{
-        height: 100px;
-        margin: 13px 15px 8px 0px;
-        padding: 6px 0px;
-        transition: all 0.5peròs linear ;
-        border-top: 1px solid rgba(128, 128, 128, 0.148);
-
-    }
     #containerRotated {
         width: 100%;
-        height: 0px;
-        overflow: hidden;
-        transition: all 0.3s ease-in-out ;
+        min-height: 100px;
         display: flex;
-        margin: 0px;
-        border-top: 0px solid rgba(128, 128, 128, 0.148);
-        padding: 0px;
+        margin: 13px 15px 8px 0px;
+        border-top: 1px solid rgba(128, 128, 128, 0.148);
+        padding: 6px 0px;
         box-sizing: border-box;
         #containerSlider {
             display: flex;
@@ -169,7 +160,7 @@
         width: 100%;
         height: auto;
         display: flex;
-        margin: 10px 15px 0px 0px;
+        margin: 10px 0px 0px 0px;
         border-top: 1px solid rgba(128, 128, 128, 0.148);
         padding-bottom: 6px;
         box-sizing: border-box;
@@ -274,5 +265,24 @@
                 margin-top: 16px;
             }
         }
+    }
+
+    #filterInfo {
+        margin: 10px 16px 0;
+        padding: 10px 12px;
+        border-radius: 10px;
+        border: 1px solid rgba(54, 94, 176, 0.25);
+        background: rgba(54, 94, 176, 0.08);
+        color: #23448a;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    #noOperations {
+        font-size: 14px;
+        color: #5d5d5d;
+        margin: 14px 16px 0;
+        padding: 10px 0;
+        border-top: 1px solid rgba(128, 128, 128, 0.148);
     }
 }

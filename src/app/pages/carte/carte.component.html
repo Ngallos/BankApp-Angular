@@ -67,7 +67,7 @@
             {{ca.addebito}}
         </div>
     </div>
-    <div class="pays">{{randomDisponibilita | currency:'EUR':true}}
+    <div class="pays">{{ca.importo | currency:'EUR':true}}
     </div>
 </div>
 <app-tutti-imovimenti [tuttiMovimenti]="operation?.records" *ngIf="operation"></app-tutti-imovimenti>

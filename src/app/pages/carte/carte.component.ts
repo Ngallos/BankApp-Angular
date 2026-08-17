@@ -42,14 +42,16 @@ randomDisponibilita = Math.floor(Math.random() * 3000) + 1
       arrow: '../../../assets/images/Carte/arrow.svg',
       addebitare: 'Da addebitare: ',
       mese: 'Febbraio',
-      addebito: '15/03'
+      addebito: '15/03',
+      importo: 96
     },
     {
       number: '',
       arrow: '../../../assets/images/Carte/arrow.svg',
       addebitare: 'Addebitato: ',
       mese: 'Gennaio',
-      addebito: '15/02'
+      addebito: '15/02',
+      importo: 128.5
     }
   ];
 

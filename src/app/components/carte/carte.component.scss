@@ -83,26 +83,29 @@
     #starContainer {
       display: flex;
       flex-direction: column;
+      width: 56px;
+      align-items: center;
       cursor: pointer;
     }
 
     #star {
       width: 25px;
       height: 25px;
-      margin: 13px 0 -8px 13px;
+      margin: 8px 0 -4px 0;
     }
 
     #prefer {
       font-size: 11px;
       align-self: center;
       color: rgb(27, 104, 40);
-      margin-left: 4px;
+      margin-left: 0;
     }
   }
 
   #containerSaldo {
     display: flex;
     justify-content: space-between;
+    align-items: flex-start;
     overflow: hidden;
     width: auto;
     margin: 0 20px;
@@ -110,6 +113,8 @@
     text-overflow: ellipsis;
 
     #saldo {
+      flex: 1;
+      min-width: 0;
       font-size: 28px;
       font-weight: bold;
       white-space: nowrap;
@@ -134,13 +139,15 @@
     }
 
     #containerEye {
+      flex: 0 0 56px;
       display: flex;
       flex-direction: column;
-      margin-right: 5px;
+      align-items: center;
+      margin-right: 0;
       cursor: pointer;
 
       #eye {
-        margin: 7px 0 3px 3px;
+        margin: 7px 0 3px 0;
         width: 30px;
       }
 
@@ -149,7 +156,7 @@
         font-size: 11px;
         align-self: center;
         color: rgb(27, 104, 40);
-        margin-right: -3px;
+        margin-right: 0;
       }
     }
   }

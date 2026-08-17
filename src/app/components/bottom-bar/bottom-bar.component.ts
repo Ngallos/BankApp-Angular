@@ -8,27 +8,32 @@ import { Component, Output, Input, EventEmitter } from '@angular/core';
 export class BottomBarComponent {
   menuItems: any = [
     {
-      name: 'conti',
+      name: 'Conti',
+      path: 'conti',
       url: '../../assets/images/bottom-component/conti_inactive.svg',
       url1: '../../assets/images/bottom-component/conti.svg',
     },
     {
-      name: 'carte',
+      name: 'Carte',
+      path: 'carte',
       url: '../../assets/images/bottom-component/carte_inactive.svg',
       url1: '../../assets/images/bottom-component/carte.svg',
     },
     {
-      name: 'operazioni',
+      name: 'Operazioni',
+      path: 'operazioni',
       url: '../../assets/images/bottom-component/operazioni_inactive.svg',
       url1: '../../assets/images/bottom-component/operazioni.svg',
     },
     {
-      name: 'parla con noi',
+      name: 'Parla con noi',
+      path: 'parlaconnoi',
       url: '../../assets/images/bottom-component/parla_con_noi_inactive.svg',
       url1: '../../assets/images/bottom-component/parla_con_noi.svg',
     },
     {
-      name: 'altro',
+      name: 'Altro',
+      path: 'altro',
       url: '../../assets/images/bottom-component/altro_inactive.svg',
       url1: '../../assets/images/bottom-component/altro.svg',
     },

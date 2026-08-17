@@ -93,4 +93,34 @@ export class TuttiIMovimentiComponent implements OnInit {
     const index = (text || 'M').split('').reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % palette.length;
     return palette[index];
   }
+
+  isContabilizzata(operation: any): boolean {
+    const raw =
+      operation?.fields?.contabilizzata ??
+      operation?.fields?.contabilizzato ??
+      operation?.fields?.settled ??
+      operation?.fields?.booked;
+
+    if (typeof raw === 'boolean') {
+      return raw;
+    }
+
+    if (typeof raw === 'string') {
+      const value = raw.trim().toLowerCase();
+      if (['true', '1', 'yes', 'si', 'sì', 'contabilizzato'].includes(value)) {
+        return true;
+      }
+      if (['false', '0', 'no', 'non contabilizzato'].includes(value)) {
+        return false;
+      }
+    }
+
+    const timestamp = Number(operation?.fields?.date || 0);
+    const nowInSeconds = Math.floor(Date.now() / 1000);
+    return timestamp > 0 && (nowInSeconds - timestamp) > (2 * 24 * 60 * 60);
+  }
+
+  getStatoOperazioneLabel(operation: any): string {
+    return this.isContabilizzata(operation) ? 'CONTABILIZZATO' : 'NON CONTABILIZZATO';
+  }
 }

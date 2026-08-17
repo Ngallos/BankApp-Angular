@@ -11,15 +11,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  background: rgba(255, 255, 255, 0.55);
   backdrop-filter: blur(2px);
   z-index: 9999;
 }
 
 router-outlet {
-  display: block;
-  min-height: 100vh;
-  padding-bottom: 86px;
-  box-sizing: border-box;
+  display: contents;
 }
 
 bottom-bar {

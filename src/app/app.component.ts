@@ -12,16 +12,22 @@ export class AppComponent implements OnInit {
   router = inject(Router);
   isAuth = true;
   isLoading = false;
+  private hideLoaderTimeout?: ReturnType<typeof setTimeout>;
 
   ngOnInit(): void {
     this.router.events.subscribe((event) => {
       if (event instanceof NavigationStart) {
+        if (this.hideLoaderTimeout) {
+          clearTimeout(this.hideLoaderTimeout);
+        }
         this.isLoading = true;
         return;
       }
 
       if (event instanceof NavigationEnd || event instanceof NavigationCancel || event instanceof NavigationError) {
-        this.isLoading = false;
+        this.hideLoaderTimeout = setTimeout(() => {
+          this.isLoading = false;
+        }, 150);
       }
     });
   }

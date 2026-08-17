@@ -225,9 +225,10 @@
         width: 40px;
         height: 40px;
         transform: rotate(90deg);
-        border-radius: 100%;
-        border: rgb(32, 125, 11);
-        box-shadow: -5px 10px 5px -4px rgb(80, 183, 72);
+        border-radius: 50%;
+        background: transparent;
+        border: none;
+        box-shadow: none;
     }
 
     .arrow-reverse {
@@ -235,9 +236,10 @@
         width: 40px;
         height: 40px;
         transform: rotate(270deg);
-        border-radius: 100%;
-        border: rgb(32, 125, 11);
-        box-shadow: 5px -10px 5px -4px rgb(80, 183, 72);
+        border-radius: 50%;
+        background: transparent;
+        border: none;
+        box-shadow: none;
     }
 
     .textAddebiti {
